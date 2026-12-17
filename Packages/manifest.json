@@ -46,7 +46,7 @@
     "com.unity.ai.assistant": "2.21.0-pre.2",
     "com.unity.ai.inference": "2.6.1",
     "com.unity.pipeline": "0.10.0-exp.1",
-    "com.tuyoogame.yooasset": "https://github.com/tuyoogame/YooAsset.git?path=Assets/YooAsset#3.0.7",
+    "com.tuyoogame.yooasset": "file:com.tuyoogame.yooasset-3.0.7.tgz",
     "com.cysharp.unitask": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask#2.5.11",
     "com.code-philosophy.hybridclr": "https://github.com/focus-creative-games/hybridclr_unity.git#v9.0.3",
     "com.unity.2d.sprite": "1.0.0",
