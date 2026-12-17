@@ -1,6 +1,7 @@
 ﻿using System;
 using MythMerge;
 using MythMerge.LauncherEngine;
+using UnityEngine;
 
 namespace MGame
 {
@@ -17,6 +18,7 @@ namespace MGame
         public Type[] fsmStateTypes =
         {
             typeof(FsmStateLoading),
+            typeof(FsmStateLobby),
             typeof(FsmStateMerge),
         };
 
@@ -45,9 +47,32 @@ namespace MGame
 
         public void ToState<T>(params object[] enterParams) where T : FsmStateBase, new()
         {
-            if (_fsm == null) return;
-            ((FsmStateBase)_fsm.CurrentState).ToState<T>(_fsm);
+            if (!(_fsm?.CurrentState is FsmStateBase state) || state is T)
+            {
+                return;
+            }
+            stateEnterParams = enterParams;
+            state.ToState<T>(_fsm);
+        }
 
+        public override void OnStart()
+        {
+            EnableUpdate();
+        }
+
+        public override void Update()
+        {
+            _fsmManager.Update(Time.deltaTime, Time.unscaledDeltaTime);
+        }
+
+        public override void OnShutDown()
+        {
+            base.OnShutDown();
+            if (_fsm != null)
+            {
+                _fsmManager.DestroyFsm(_fsm);
+                _fsm = null;
+            }
         }
     }
 }

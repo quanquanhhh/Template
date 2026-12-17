@@ -1,17 +1,10 @@
-// **********************************************
-// 
 // Author : xuejie.guo
-// Date : 2023/06/25/11:49
-// Ver : 1.0.0
-// Description : LFsmStateLaunchGame.cs
-// ChangeLog :
-// **********************************************
-
 using System;
-using System.Linq;
-using UnityEngine;
+using System.Reflection;
 using System.Threading.Tasks;
+using Cysharp.Threading.Tasks;
 using MythMerge.LauncherEngine;
+using UnityEngine;
 
 namespace MythMerge
 {
@@ -19,48 +12,45 @@ namespace MythMerge
     {
         protected override void OnInit(IFsm<MMLauncherFsm> procedureOwner)
         {
-            stepDeltaProgress = 0.01f;
+            stepDeltaProgress = 0.16f;
             base.OnInit(procedureOwner);
         }
 
-        protected override void OnEnter(IFsm<MMLauncherFsm> procedureOwner)
+        protected override async void OnEnter(IFsm<MMLauncherFsm> procedureOwner)
         {
             base.OnEnter(procedureOwner);
-             
-            var assemblies = AppDomain.CurrentDomain.GetAssemblies();
-            if (assemblies.Length > 0)
+            var launcher = procedureOwner.Owner;
+            var token = launcher.Token;
+            try
             {
-                Debug.Log($"Search Main Assemblies:{this.GetType().FullName}");
-
-                string[] targetNames =
+                var type = launcher.HotAssembly.GetType("MythMerge.GameApp", true);
+                var entrance = type.GetMethod("Entrance", BindingFlags.Public | BindingFlags.Static);
+                var exit = type.GetMethod("Exit", BindingFlags.Public | BindingFlags.Static);
+                if (entrance == null || exit == null)
                 {
-                    "Assembly-CSharp"
-#if UNITY_EDITOR
-                    , "Custom-CSharp"
-#endif
+                    throw new GameFrameworkException("The game assembly must provide GameApp.Entrance and GameApp.Exit.");
+                }
 
-                };
-
-                foreach (var assembly in assemblies)
+                launcher.ExitGame = (Func<Task>)Delegate.CreateDelegate(typeof(Func<Task>), exit);
+                var startGame = (Func<object[], Task>)Delegate.CreateDelegate(typeof(Func<object[], Task>), entrance);
+                launcher.ShowInitializeText(0.92f);
+                await startGame(new object[] { LauncherSettings.Instance, launcher.Package, token });
+                token.ThrowIfCancellationRequested();
+                launcher.ShowInitializeText(1f);
+                await UniTask.Delay(350, ignoreTimeScale: true, cancellationToken: token);
+                if (launcher.LoadingView != null)
                 {
-                    if (targetNames.Contains(assembly.GetName().Name))
-                    {
-                        var type = assembly.GetType("MythMerge.GameApp");
-                        if (type != null)
-                        {
-                            var method = type.GetMethod("Entrance");
-                            object[] objects = new object[] {new object[] {assembly.GetName().Name}};
-                            if (method != null)
-                            {
-                                method ?.Invoke(type, objects);
-                                Log.Info($"LaunchGame Called"); 
-                            }
-                        }
-                    }
+                    UnityEngine.Object.Destroy(launcher.LoadingView);
+                    launcher.LoadingView = null;
                 }
             }
+            catch (OperationCanceledException)
+            {
+            }
+            catch (Exception error)
+            {
+                launcher.Fail(error);
+            }
         }
-
- 
     }
 }

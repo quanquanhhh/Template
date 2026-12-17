@@ -68,7 +68,8 @@ namespace MythMerge
 #if UNITY_EDITOR
                 return EPlayMode.EditorSimulateMode;
 #else
-                return EPlayMode.HostPlayMode;
+                var configuredMode = LauncherSettings.Instance.PlayMode;
+                return configuredMode == EPlayMode.EditorSimulateMode ? EPlayMode.HostPlayMode : configuredMode;
 #endif
             }
         }

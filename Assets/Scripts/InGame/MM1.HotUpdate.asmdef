@@ -1,0 +1,13 @@
+{
+    "name": "MM1.HotUpdate",
+    "references": [
+        "MM1.Framework",
+        "MM1.Launcher",
+        "UniTask",
+        "YooAsset",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro",
+        "Unity.InputSystem",
+        "DOTween.Modules"
+    ]
+}

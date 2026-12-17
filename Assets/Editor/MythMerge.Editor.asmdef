@@ -1,5 +1,5 @@
 {
     "name": "MythMerge.Editor",
-    "references": ["MM1.HotUpdate", "MM1.Launcher", "YooAsset", "YooAsset.Editor", "HybridCLR.Editor"],
+    "references": ["MM1.HotUpdate", "MM1.Launcher", "MM1.Framework", "YooAsset", "YooAsset.Editor", "HybridCLR.Editor", "UnityEngine.UI", "Unity.TextMeshPro"],
     "includePlatforms": ["Editor"]
 }

@@ -1,0 +1,4987 @@
+{
+  "id": 27,
+  "rows": 12,
+  "columns": 8,
+  "storageSlots": 5,
+  "seconds": 240,
+  "storageUnlocked": [
+    true,
+    true,
+    true,
+    false,
+    false
+  ],
+  "migrationNote": "2026-11-13 新节奏35关；固定3个可用备用格，难度通过连续段/断段/可见/未知调整。最少步数是当前参考归列规则、固定真实类型下的最优值。",
+  "targetDifficulty": -1,
+  "seed": 243190,
+  "legacyV1Difficulty": -1,
+  "transferTiming": {
+    "launchInterval": 0.065,
+    "jumpDuration": 0.42,
+    "followInterval": 0.1,
+    "feedDuration": 0.12,
+    "arcHeight": 160.0,
+    "jumpHeight": 65.0,
+    "referencePetSize": 34.0,
+    "minBaseSpeed": 420.0,
+    "maxBaseSpeed": 540.0,
+    "overallSpeedMultiplier": 1.0,
+    "singlePetSpeedMultiplier": 1.06,
+    "multiPetSpeedMultiplier": 0.97,
+    "nearDistance": 98.0,
+    "farDistance": 882.0,
+    "petSpacing": 6.0,
+    "turnRadius": 28.0,
+    "obstacleClearance": 8.0,
+    "nearCrossingMultiplier": 1.0,
+    "farCrossingMultiplier": 1.95,
+    "nearFallingMultiplier": 2.6,
+    "farFallingMultiplier": 1.608,
+    "fallTransitionDistance": 140.0,
+    "transitionCurvePower": 1.0,
+    "landingSlowdownDistance": 85.0,
+    "formationDistance": 80.0
+  },
+  "generationParameters": null,
+  "title": "找到整理的顺序",
+  "tutorial": false,
+  "cells": [
+    {
+      "type": 0,
+      "hidden": false
+    },
+    {
+      "type": 0,
+      "hidden": false
+    },
+    {
+      "type": 0,
+      "hidden": false
+    },
+    {
+      "type": 0,
+      "hidden": false
+    },
+    {
+      "type": 0,
+      "hidden": false
+    },
+    {
+      "type": 0,
+      "hidden": false
+    },
+    {
+      "type": 0,
+      "hidden": false
+    },
+    {
+      "type": 3,
+      "hidden": false
+    },
+    {
+      "type": 3,
+      "hidden": false
+    },
+    {
+      "type": 3,
+      "hidden": false
+    },
+    {
+      "type": 1,
+      "hidden": false
+    },
+    {
+      "type": -1,
+      "hidden": false
+    },
+    {
+      "type": 1,
+      "hidden": false
+    },
+    {
+      "type": 1,
+      "hidden": false
+    },
+    {
+      "type": 0,
+      "hidden": false
+    },
+    {
+      "type": 0,
+      "hidden": false
+    },
+    {
+      "type": 1,
+      "hidden": false
+    },
+    {
+      "type": 2,
+      "hidden": false
+    },
+    {
+      "type": 2,
+      "hidden": false
+    },
+    {
+      "type": 0,
+      "hidden": false
+    },
+    {
+      "type": 1,
+      "hidden": false
+    },
+    {
+      "type": -1,
+      "hidden": false
+    },
+    {
+      "type": -1,
+      "hidden": false
+    },
+    {
+      "type": -1,
+      "hidden": false
+    },
+    {
+      "type": 2,
+      "hidden": false
+    },
+    {
+      "type": 2,
+      "hidden": false
+    },
+    {
+      "type": 2,
+      "hidden": false
+    },
+    {
+      "type": 2,
+      "hidden": false
+    },
+    {
+      "type": 2,
+      "hidden": false
+    },
+    {
+      "type": 2,
+      "hidden": false
+    },
+    {
+      "type": 2,
+      "hidden": false
+    },
+    {
+      "type": 0,
+      "hidden": false
+    },
+    {
+      "type": -1,
+      "hidden": false
+    },
+    {
+      "type": -1,
+      "hidden": false
+    },
+    {
+      "type": -1,
+      "hidden": false
+    },
+    {
+      "type": -1,
+      "hidden": false
+    },
+    {
+      "type": 3,
+      "hidden": false
+    },
+    {
+      "type": 3,
+      "hidden": false
+    },
+    {
+      "type": 3,
+      "hidden": false
+    },
+    {
+      "type": 3,
+      "hidden": false
+    },
+    {
+      "type": 3,
+      "hidden": false
+    },
+    {
+      "type": 3,
+      "hidden": true
+    },
+    {
+      "type": 1,
+      "hidden": false
+    },
+    {
+      "type": 0,
+      "hidden": false
+    },
+    {
+      "type": -1,
+      "hidden": false
+    },
+    {
+      "type": -1,
+      "hidden": false
+    },
+    {
+      "type": -1,
+      "hidden": false
+    },
+    {
+      "type": -1,
+      "hidden": false
+    },
+    {
+      "type": 4,
+      "hidden": false
+    },
+    {
+      "type": 4,
+      "hidden": true
+    },
+    {
+      "type": 4,
+      "hidden": false
+    },
+    {
+      "type": 4,
+      "hidden": false
+    },
+    {
+      "type": 4,
+      "hidden": false
+    },
+    {
+      "type": 3,
+      "hidden": false
+    },
+    {
+      "type": 3,
+      "hidden": false
+    },
+    {
+      "type": 1,
+      "hidden": false
+    },
+    {
+      "type": 1,
+      "hidden": false
+    },
+    {
+      "type": 2,
+      "hidden": false
+    },
+    {
+      "type": 1,
+      "hidden": false
+    },
+    {
+      "type": 1,
+      "hidden": false
+    },
+    {
+      "type": 5,
+      "hidden": true
+    },
+    {
+      "type": 5,
+      "hidden": true
+    },
+    {
+      "type": 5,
+      "hidden": true
+    },
+    {
+      "type": 5,
+      "hidden": true
+    },
+    {
+      "type": 5,
+      "hidden": true
+    },
+    {
+      "type": 5,
+      "hidden": true
+    },
+    {
+      "type": 5,
+      "hidden": true
+    },
+    {
+      "type": 5,
+      "hidden": true
+    },
+    {
+      "type": 5,
+      "hidden": true
+    },
+    {
+      "type": 5,
+      "hidden": false
+    },
+    {
+      "type": 5,
+      "hidden": false
+    },
+    {
+      "type": 5,
+      "hidden": false
+    },
+    {
+      "type": 6,
+      "hidden": true
+    },
+    {
+      "type": 6,
+      "hidden": true
+    },
+    {
+      "type": 6,
+      "hidden": true
+    },
+    {
+      "type": 6,
+      "hidden": true
+    },
+    {
+      "type": 6,
+      "hidden": true
+    },
+    {
+      "type": 6,
+      "hidden": true
+    },
+    {
+      "type": 6,
+      "hidden": true
+    },
+    {
+      "type": 6,
+      "hidden": true
+    },
+    {
+      "type": 6,
+      "hidden": true
+    },
+    {
+      "type": 6,
+      "hidden": false
+    },
+    {
+      "type": 6,
+      "hidden": false
+    },
+    {
+      "type": 6,
+      "hidden": false
+    },
+    {
+      "type": 4,
+      "hidden": false
+    },
+    {
+      "type": 4,
+      "hidden": false
+    },
+    {
+      "type": 4,
+      "hidden": false
+    },
+    {
+      "type": 4,
+      "hidden": false
+    },
+    {
+      "type": 4,
+      "hidden": false
+    },
+    {
+      "type": 4,
+      "hidden": true
+    },
+    {
+      "type": 4,
+      "hidden": true
+    },
+    {
+      "type": 2,
+      "hidden": false
+    },
+    {
+      "type": 2,
+      "hidden": false
+    },
+    {
+      "type": 1,
+      "hidden": false
+    },
+    {
+      "type": 1,
+      "hidden": false
+    },
+    {
+      "type": 3,
+      "hidden": false
+    }
+  ],
+  "fixedAnimalIds": [
+    "pig",
+    "cat",
+    "dog",
+    "rabbit",
+    "panda",
+    "fox",
+    "frog"
+  ],
+  "rules": {
+    "version": "preview-v5-confirmed-transfers",
+    "movementVersion": "preview-v5-confirmed-transfers",
+    "confirmed": false,
+    "emptyColumnTransfer": 1,
+    "lockCompleted": true,
+    "allowHiddenPick": false,
+    "revealTopOnInitialize": false,
+    "revealExposedSameType": false,
+    "goalAllTypesFullAndStorageEmpty": true,
+    "timeoutFails": false,
+    "undoUnlimited": false,
+    "videoEntryEnabled": false,
+    "storageUnlockEnabled": false,
+    "shufflePolicy": "disabled-pending-confirmation",
+    "confirmationNote": ""
+  },
+  "weights": {
+    "version": "V1",
+    "mixed": 1,
+    "spread": 1,
+    "cross": 1,
+    "hidden": 1
+  },
+  "score": {
+    "mixed": 0,
+    "spread": 0,
+    "cross": 0,
+    "hidden": 0,
+    "total": 11,
+    "version": "DifficultyV2",
+    "algorithmVersion": "DifficultyV2-1.0.0",
+    "strategyVersion": "PetSolver-weighted-best-first-lexicographic-v2",
+    "fingerprint": "ef07be0fc47764d5dfe4017ebc75a45e4225418fe49d30efe38e29cb69ee24f0",
+    "rulesVersion": "preview-v5-confirmed-transfers",
+    "movementVersion": "preview-v5-confirmed-transfers",
+    "analysisStatus": "ReferenceComplete",
+    "spaceStatus": "Complete",
+    "riskStatus": "Complete",
+    "initialSolvability": "Solvable",
+    "arrangementScore": 4.6753246753246751,
+    "unknownScore": 6.156270817794498,
+    "spaceScore": 0.0,
+    "riskScore": 0.0,
+    "rawTotal": 10.831595493119174,
+    "knownScore": 10.831595493119174,
+    "arrangementCoefficient": 0.23376623376623376,
+    "unknownCoefficient": 0.15390677044486245,
+    "spaceCoefficient": 0.0,
+    "riskCoefficient": 0.0,
+    "hiddenRatio": 0.26190476190476192,
+    "hiddenEntropy": 0.58764403260765663,
+    "groups": 25,
+    "totalPets": 84,
+    "types": 7,
+    "hiddenCells": 22,
+    "unlockedStorage": 3,
+    "minStorage": 0,
+    "riskActions": 203,
+    "riskDeadEnds": 0,
+    "riskUnknown": 0,
+    "riskStatesChecked": 8,
+    "arrangementComplete": true,
+    "unknownComplete": true,
+    "spaceComplete": true,
+    "riskComplete": true,
+    "complete": true,
+    "referenceOnly": true,
+    "initialSolvable": true,
+    "hiddenTypeCounts": [
+      0,
+      0,
+      0,
+      1,
+      3,
+      9,
+      9
+    ],
+    "analysisParameters": {
+      "maxNodes": 500000,
+      "milliseconds": 60000,
+      "riskPrefixStates": 8,
+      "strategyVersion": "PetSolver-weighted-best-first-lexicographic-v2"
+    },
+    "storageProofs": [
+      {
+        "available": 0,
+        "visitedNodes": 273,
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "solved": true,
+        "exhausted": false,
+        "allowedSlots": [],
+        "solution": [
+          {
+            "from": 0,
+            "to": 1,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 10
+          },
+          {
+            "from": 3,
+            "to": 2,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 7
+          },
+          {
+            "from": 7,
+            "to": 0,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 11
+          },
+          {
+            "from": 7,
+            "to": 1,
+            "count": 2,
+            "heldCount": 2,
+            "actualCount": 2,
+            "sourceIndex": 9
+          },
+          {
+            "from": 1,
+            "to": 3,
+            "count": 4,
+            "heldCount": 4,
+            "actualCount": 4,
+            "sourceIndex": 8
+          },
+          {
+            "from": 1,
+            "to": 2,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 7
+          },
+          {
+            "from": 1,
+            "to": 7,
+            "count": 2,
+            "heldCount": 2,
+            "actualCount": 2,
+            "sourceIndex": 5
+          },
+          {
+            "from": 1,
+            "to": 3,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 4
+          },
+          {
+            "from": 1,
+            "to": 2,
+            "count": 2,
+            "heldCount": 2,
+            "actualCount": 2,
+            "sourceIndex": 2
+          },
+          {
+            "from": 3,
+            "to": 1,
+            "count": 6,
+            "heldCount": 6,
+            "actualCount": 6,
+            "sourceIndex": 6
+          },
+          {
+            "from": 0,
+            "to": 3,
+            "count": 4,
+            "heldCount": 4,
+            "actualCount": 4,
+            "sourceIndex": 7
+          },
+          {
+            "from": 2,
+            "to": 0,
+            "count": 5,
+            "heldCount": 5,
+            "actualCount": 5,
+            "sourceIndex": 7
+          },
+          {
+            "from": 7,
+            "to": 2,
+            "count": 4,
+            "heldCount": 4,
+            "actualCount": 4,
+            "sourceIndex": 7
+          },
+          {
+            "from": 4,
+            "to": 1,
+            "count": 2,
+            "heldCount": 2,
+            "actualCount": 2,
+            "sourceIndex": 10
+          },
+          {
+            "from": 4,
+            "to": 2,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 9
+          },
+          {
+            "from": 4,
+            "to": 1,
+            "count": 2,
+            "heldCount": 2,
+            "actualCount": 2,
+            "sourceIndex": 7
+          },
+          {
+            "from": 4,
+            "to": 3,
+            "count": 2,
+            "heldCount": 2,
+            "actualCount": 2,
+            "sourceIndex": 5
+          },
+          {
+            "from": 4,
+            "to": 7,
+            "count": 3,
+            "heldCount": 3,
+            "actualCount": 3,
+            "sourceIndex": 2
+          },
+          {
+            "from": 7,
+            "to": 4,
+            "count": 4,
+            "heldCount": 4,
+            "actualCount": 4,
+            "sourceIndex": 6
+          },
+          {
+            "from": 4,
+            "to": 7,
+            "count": 6,
+            "heldCount": 6,
+            "actualCount": 6,
+            "sourceIndex": 0
+          },
+          {
+            "from": 5,
+            "to": 4,
+            "count": 3,
+            "heldCount": 3,
+            "actualCount": 3,
+            "sourceIndex": 9
+          },
+          {
+            "from": 5,
+            "to": 4,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 8
+          },
+          {
+            "from": 5,
+            "to": 4,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 7
+          },
+          {
+            "from": 5,
+            "to": 4,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 6
+          },
+          {
+            "from": 5,
+            "to": 4,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 5
+          },
+          {
+            "from": 5,
+            "to": 4,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 4
+          },
+          {
+            "from": 5,
+            "to": 4,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 3
+          },
+          {
+            "from": 5,
+            "to": 4,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 2
+          },
+          {
+            "from": 5,
+            "to": 4,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 1
+          },
+          {
+            "from": 4,
+            "to": 5,
+            "count": 11,
+            "heldCount": 11,
+            "actualCount": 11,
+            "sourceIndex": 0
+          },
+          {
+            "from": 6,
+            "to": 4,
+            "count": 3,
+            "heldCount": 3,
+            "actualCount": 3,
+            "sourceIndex": 9
+          },
+          {
+            "from": 6,
+            "to": 4,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 8
+          },
+          {
+            "from": 6,
+            "to": 4,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 7
+          },
+          {
+            "from": 6,
+            "to": 4,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 6
+          },
+          {
+            "from": 6,
+            "to": 4,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 5
+          },
+          {
+            "from": 6,
+            "to": 4,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 4
+          },
+          {
+            "from": 6,
+            "to": 4,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 3
+          },
+          {
+            "from": 6,
+            "to": 4,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 2
+          },
+          {
+            "from": 6,
+            "to": 4,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 1
+          },
+          {
+            "from": 4,
+            "to": 6,
+            "count": 11,
+            "heldCount": 11,
+            "actualCount": 11,
+            "sourceIndex": 0
+          }
+        ]
+      }
+    ],
+    "riskProofs": [
+      {
+        "stateIndex": 0,
+        "visitedNodes": 1,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 1,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 97,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 8,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 97,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 97,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 408,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 0,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 63,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 8,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 130,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 386,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 29,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 3,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 94,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 8,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 94,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 94,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 6008,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 2,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 125,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 8,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 125,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 125,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 6409,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 0,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 100,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 1,
+          "count": 2,
+          "heldCount": 2,
+          "actualCount": 2,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 128,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 8,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 128,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 128,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 115,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 5,
+          "to": 8,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 115,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 5,
+          "to": 9,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 115,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 5,
+          "to": 10,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 115,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 6,
+          "to": 8,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 115,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 6,
+          "to": 9,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 115,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 6,
+          "to": 10,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 103,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 8,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 103,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 103,
+        "stateFingerprint": "27e567982d4f79e750b92b7b65ca93dda8d603477b0edd97881fe31367ebf86c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 39,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 8,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 39,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 9,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 39,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 10,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 97,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 8,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 97,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 97,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 1,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 3,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 1,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 8,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 1,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 1,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 30,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 2,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 23,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 8,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 23,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 23,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 1,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 1,
+          "count": 2,
+          "heldCount": 2,
+          "actualCount": 2,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 1,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 8,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 1,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 1,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 1,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 5,
+          "to": 8,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 1,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 5,
+          "to": 9,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 1,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 5,
+          "to": 10,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 1,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 6,
+          "to": 8,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 1,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 6,
+          "to": 9,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 1,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 6,
+          "to": 10,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 31,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 0,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 1,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 8,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 1,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 1,
+        "stateFingerprint": "7b2476130f303c5e968f054687ff92194c3ccca358964bad5f24b528127d7dd2",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 1,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 8,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 1,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 9,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 1,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 10,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 1,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 8,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 1,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 1,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 76,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 8,
+          "count": 1,
+          "heldCount": 7,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 76,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 9,
+          "count": 1,
+          "heldCount": 7,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 76,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 10,
+          "count": 1,
+          "heldCount": 7,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 1,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 8,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 1,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 1,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 1,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 1,
+          "count": 2,
+          "heldCount": 2,
+          "actualCount": 2,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 1,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 8,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 1,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 1,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 1,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 5,
+          "to": 8,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 1,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 5,
+          "to": 9,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 1,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 5,
+          "to": 10,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 1,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 6,
+          "to": 8,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 1,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 6,
+          "to": 9,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 1,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 6,
+          "to": 10,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 1,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 0,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 1,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 8,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 1,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 1,
+        "stateFingerprint": "da903f1feb01d12f13078b8dd9f8443435770641ca3621ca7b2c1537da0c9c0c",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 1,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 8,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 1,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 9,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 1,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 10,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 27,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 7,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 1,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 8,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 1,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 1,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 1,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 8,
+          "count": 1,
+          "heldCount": 7,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 1,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 9,
+          "count": 1,
+          "heldCount": 7,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 1,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 10,
+          "count": 1,
+          "heldCount": 7,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 1,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 8,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 1,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 1,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 1,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 1,
+          "count": 2,
+          "heldCount": 2,
+          "actualCount": 2,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 170,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 7,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 1,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 8,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 1,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 1,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 1,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 5,
+          "to": 8,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 1,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 5,
+          "to": 9,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 1,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 5,
+          "to": 10,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 1,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 6,
+          "to": 8,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 1,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 6,
+          "to": 9,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 1,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 6,
+          "to": 10,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 1,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 1,
+          "count": 2,
+          "heldCount": 2,
+          "actualCount": 2,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 23,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 8,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 23,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 23,
+        "stateFingerprint": "6346e42e2a2aa2c77770d019d8dfdc811aa13deb9050057ba0804619e9aebdc0",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 1,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 8,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 1,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 9,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 1,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 10,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 1,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 8,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 1,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 9,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 1,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 10,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 26,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 7,
+          "count": 3,
+          "heldCount": 7,
+          "actualCount": 3,
+          "sourceIndex": 4
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 1,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 8,
+          "count": 1,
+          "heldCount": 7,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 1,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 9,
+          "count": 1,
+          "heldCount": 7,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 1,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 10,
+          "count": 1,
+          "heldCount": 7,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 1,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 8,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 1,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 1,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 1,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 8,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 1,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 1,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 1,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 5,
+          "to": 8,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 1,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 5,
+          "to": 9,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 1,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 5,
+          "to": 10,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 1,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 6,
+          "to": 8,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 1,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 6,
+          "to": 9,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 1,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 6,
+          "to": 10,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 1,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 2,
+          "count": 2,
+          "heldCount": 2,
+          "actualCount": 2,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 21,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 8,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 21,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 21,
+        "stateFingerprint": "22fd8bffd80b6d5c4339bf5b0147731e3fd200496a6f150120923b2174f569ca",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 1,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 8,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 1,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 9,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 1,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 10,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 1,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 8,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 1,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 9,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 1,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 10,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 1,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 8,
+          "count": 1,
+          "heldCount": 9,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 1,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 9,
+          "count": 1,
+          "heldCount": 9,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 1,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 10,
+          "count": 1,
+          "heldCount": 9,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 1,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 8,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 1,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 1,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 1,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 8,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 1,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 1,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 1,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 5,
+          "to": 8,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 1,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 5,
+          "to": 9,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 1,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 5,
+          "to": 10,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 1,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 6,
+          "to": 8,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 1,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 6,
+          "to": 9,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 1,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 6,
+          "to": 10,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 1,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 8,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 18,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 18,
+        "stateFingerprint": "1043cc317ca370921cd8ba800f964f5111319fde0f0dea07083741c970f7710d",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 27,
+        "stateFingerprint": "250c7c9998345e2a746b068d3d15f2ac062b4310d83c9c312fa82b2053acef04",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 9,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 27,
+        "stateFingerprint": "250c7c9998345e2a746b068d3d15f2ac062b4310d83c9c312fa82b2053acef04",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 10,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 29,
+        "stateFingerprint": "250c7c9998345e2a746b068d3d15f2ac062b4310d83c9c312fa82b2053acef04",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 9,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 29,
+        "stateFingerprint": "250c7c9998345e2a746b068d3d15f2ac062b4310d83c9c312fa82b2053acef04",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 10,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 27,
+        "stateFingerprint": "250c7c9998345e2a746b068d3d15f2ac062b4310d83c9c312fa82b2053acef04",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 9,
+          "count": 1,
+          "heldCount": 9,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 27,
+        "stateFingerprint": "250c7c9998345e2a746b068d3d15f2ac062b4310d83c9c312fa82b2053acef04",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 10,
+          "count": 1,
+          "heldCount": 9,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 27,
+        "stateFingerprint": "250c7c9998345e2a746b068d3d15f2ac062b4310d83c9c312fa82b2053acef04",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 27,
+        "stateFingerprint": "250c7c9998345e2a746b068d3d15f2ac062b4310d83c9c312fa82b2053acef04",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 29,
+        "stateFingerprint": "250c7c9998345e2a746b068d3d15f2ac062b4310d83c9c312fa82b2053acef04",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 29,
+        "stateFingerprint": "250c7c9998345e2a746b068d3d15f2ac062b4310d83c9c312fa82b2053acef04",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 27,
+        "stateFingerprint": "250c7c9998345e2a746b068d3d15f2ac062b4310d83c9c312fa82b2053acef04",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 5,
+          "to": 9,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 27,
+        "stateFingerprint": "250c7c9998345e2a746b068d3d15f2ac062b4310d83c9c312fa82b2053acef04",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 5,
+          "to": 10,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 27,
+        "stateFingerprint": "250c7c9998345e2a746b068d3d15f2ac062b4310d83c9c312fa82b2053acef04",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 6,
+          "to": 9,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 27,
+        "stateFingerprint": "250c7c9998345e2a746b068d3d15f2ac062b4310d83c9c312fa82b2053acef04",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 6,
+          "to": 10,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 11,
+        "stateFingerprint": "250c7c9998345e2a746b068d3d15f2ac062b4310d83c9c312fa82b2053acef04",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 9,
+          "count": 1,
+          "heldCount": 6,
+          "actualCount": 1,
+          "sourceIndex": 5
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 11,
+        "stateFingerprint": "250c7c9998345e2a746b068d3d15f2ac062b4310d83c9c312fa82b2053acef04",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 10,
+          "count": 1,
+          "heldCount": 6,
+          "actualCount": 1,
+          "sourceIndex": 5
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 1,
+        "stateFingerprint": "250c7c9998345e2a746b068d3d15f2ac062b4310d83c9c312fa82b2053acef04",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 8,
+          "to": 7,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 0
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 18,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 8,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 1,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 9,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 1,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 10,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 10
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 19,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 8,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 1,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 9,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 1,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 10,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 18,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 8,
+          "count": 1,
+          "heldCount": 9,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 1,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 9,
+          "count": 1,
+          "heldCount": 9,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 1,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 10,
+          "count": 1,
+          "heldCount": 9,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 1,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 8,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 1,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 1,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 19,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 8,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 1,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 1,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 18,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 5,
+          "to": 8,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 1,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 5,
+          "to": 9,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 1,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 5,
+          "to": 10,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 18,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 6,
+          "to": 8,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 1,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 6,
+          "to": 9,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 1,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 6,
+          "to": 10,
+          "count": 1,
+          "heldCount": 3,
+          "actualCount": 1,
+          "sourceIndex": 11
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 1,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 8,
+          "count": 1,
+          "heldCount": 7,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 18,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 9,
+          "count": 1,
+          "heldCount": 7,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 18,
+        "stateFingerprint": "cff7cd4ab07b1b053f44fcd3a18ca00142b49504bee91af50f9a4c3e26f2a764",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 7,
+          "to": 10,
+          "count": 1,
+          "heldCount": 7,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      }
+    ],
+    "referenceSolution": [
+      {
+        "from": 0,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 10
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 7
+      },
+      {
+        "from": 7,
+        "to": 0,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 11
+      },
+      {
+        "from": 7,
+        "to": 1,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 9
+      },
+      {
+        "from": 7,
+        "to": 2,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 7
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 6
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 0
+      },
+      {
+        "from": 3,
+        "to": 8,
+        "count": 1,
+        "heldCount": 2,
+        "actualCount": 1,
+        "sourceIndex": 8
+      },
+      {
+        "from": 3,
+        "to": 9,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 7
+      },
+      {
+        "from": 1,
+        "to": 3,
+        "count": 4,
+        "heldCount": 4,
+        "actualCount": 4,
+        "sourceIndex": 8
+      },
+      {
+        "from": 8,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 0
+      },
+      {
+        "from": 9,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 0
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "count": 1,
+        "heldCount": 2,
+        "actualCount": 1,
+        "sourceIndex": 11
+      },
+      {
+        "from": 4,
+        "to": 8,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 10
+      },
+      {
+        "from": 4,
+        "to": 2,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 9
+      },
+      {
+        "from": 4,
+        "to": 9,
+        "count": 1,
+        "heldCount": 2,
+        "actualCount": 1,
+        "sourceIndex": 8
+      },
+      {
+        "from": 4,
+        "to": 10,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 7
+      },
+      {
+        "from": 0,
+        "to": 4,
+        "count": 4,
+        "heldCount": 4,
+        "actualCount": 4,
+        "sourceIndex": 7
+      },
+      {
+        "from": 1,
+        "to": 0,
+        "count": 3,
+        "heldCount": 3,
+        "actualCount": 3,
+        "sourceIndex": 7
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 5
+      },
+      {
+        "from": 3,
+        "to": 1,
+        "count": 6,
+        "heldCount": 6,
+        "actualCount": 6,
+        "sourceIndex": 6
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "count": 6,
+        "heldCount": 6,
+        "actualCount": 6,
+        "sourceIndex": 5
+      },
+      {
+        "from": 4,
+        "to": 7,
+        "count": 3,
+        "heldCount": 3,
+        "actualCount": 3,
+        "sourceIndex": 2
+      },
+      {
+        "from": 8,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 0
+      },
+      {
+        "from": 4,
+        "to": 7,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 0
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "count": 3,
+        "heldCount": 3,
+        "actualCount": 3,
+        "sourceIndex": 9
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 8
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 7
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 6
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 5
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 4
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 3
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 2
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 1
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "count": 11,
+        "heldCount": 11,
+        "actualCount": 11,
+        "sourceIndex": 0
+      },
+      {
+        "from": 6,
+        "to": 4,
+        "count": 3,
+        "heldCount": 3,
+        "actualCount": 3,
+        "sourceIndex": 9
+      },
+      {
+        "from": 6,
+        "to": 4,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 8
+      },
+      {
+        "from": 6,
+        "to": 4,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 7
+      },
+      {
+        "from": 6,
+        "to": 4,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 6
+      },
+      {
+        "from": 6,
+        "to": 4,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 5
+      },
+      {
+        "from": 6,
+        "to": 4,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 4
+      },
+      {
+        "from": 6,
+        "to": 4,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 3
+      },
+      {
+        "from": 6,
+        "to": 4,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 2
+      },
+      {
+        "from": 6,
+        "to": 4,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 1
+      },
+      {
+        "from": 4,
+        "to": 6,
+        "count": 11,
+        "heldCount": 11,
+        "actualCount": 11,
+        "sourceIndex": 0
+      },
+      {
+        "from": 1,
+        "to": 4,
+        "count": 8,
+        "heldCount": 8,
+        "actualCount": 8,
+        "sourceIndex": 4
+      },
+      {
+        "from": 1,
+        "to": 0,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 2
+      },
+      {
+        "from": 9,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 0
+      },
+      {
+        "from": 10,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 0
+      },
+      {
+        "from": 1,
+        "to": 4,
+        "count": 4,
+        "heldCount": 4,
+        "actualCount": 4,
+        "sourceIndex": 0
+      }
+    ]
+  },
+  "solution": [
+    {
+      "from": 1,
+      "to": 0,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 8
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 7
+    },
+    {
+      "from": 3,
+      "to": 2,
+      "count": 2,
+      "heldCount": 2,
+      "actualCount": 2,
+      "sourceIndex": 7
+    },
+    {
+      "from": 4,
+      "to": 3,
+      "count": 2,
+      "heldCount": 2,
+      "actualCount": 2,
+      "sourceIndex": 10
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "count": 2,
+      "heldCount": 2,
+      "actualCount": 2,
+      "sourceIndex": 5
+    },
+    {
+      "from": 0,
+      "to": 1,
+      "count": 2,
+      "heldCount": 2,
+      "actualCount": 2,
+      "sourceIndex": 10
+    },
+    {
+      "from": 7,
+      "to": 0,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 11
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "count": 3,
+      "heldCount": 3,
+      "actualCount": 3,
+      "sourceIndex": 4
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "count": 2,
+      "heldCount": 2,
+      "actualCount": 2,
+      "sourceIndex": 2
+    },
+    {
+      "from": 7,
+      "to": 1,
+      "count": 2,
+      "heldCount": 2,
+      "actualCount": 2,
+      "sourceIndex": 9
+    },
+    {
+      "from": 4,
+      "to": 7,
+      "count": 3,
+      "heldCount": 3,
+      "actualCount": 3,
+      "sourceIndex": 9
+    },
+    {
+      "from": 4,
+      "to": 1,
+      "count": 2,
+      "heldCount": 2,
+      "actualCount": 2,
+      "sourceIndex": 7
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "count": 4,
+      "heldCount": 4,
+      "actualCount": 4,
+      "sourceIndex": 7
+    },
+    {
+      "from": 2,
+      "to": 0,
+      "count": 5,
+      "heldCount": 5,
+      "actualCount": 5,
+      "sourceIndex": 7
+    },
+    {
+      "from": 3,
+      "to": 1,
+      "count": 6,
+      "heldCount": 6,
+      "actualCount": 6,
+      "sourceIndex": 6
+    },
+    {
+      "from": 7,
+      "to": 2,
+      "count": 5,
+      "heldCount": 5,
+      "actualCount": 5,
+      "sourceIndex": 7
+    },
+    {
+      "from": 4,
+      "to": 3,
+      "count": 6,
+      "heldCount": 6,
+      "actualCount": 6,
+      "sourceIndex": 5
+    },
+    {
+      "from": 4,
+      "to": 7,
+      "count": 3,
+      "heldCount": 3,
+      "actualCount": 3,
+      "sourceIndex": 2
+    },
+    {
+      "from": 7,
+      "to": 4,
+      "count": 4,
+      "heldCount": 4,
+      "actualCount": 4,
+      "sourceIndex": 6
+    },
+    {
+      "from": 7,
+      "to": 4,
+      "count": 6,
+      "heldCount": 6,
+      "actualCount": 6,
+      "sourceIndex": 0
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "count": 3,
+      "heldCount": 3,
+      "actualCount": 3,
+      "sourceIndex": 9
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 8
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 7
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 6
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 5
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 4
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 3
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 2
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 1
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 0
+    },
+    {
+      "from": 6,
+      "to": 5,
+      "count": 3,
+      "heldCount": 3,
+      "actualCount": 3,
+      "sourceIndex": 9
+    },
+    {
+      "from": 6,
+      "to": 5,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 8
+    },
+    {
+      "from": 6,
+      "to": 5,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 7
+    },
+    {
+      "from": 6,
+      "to": 5,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 6
+    },
+    {
+      "from": 6,
+      "to": 5,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 5
+    },
+    {
+      "from": 6,
+      "to": 5,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 4
+    },
+    {
+      "from": 6,
+      "to": 5,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 3
+    },
+    {
+      "from": 6,
+      "to": 5,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 2
+    },
+    {
+      "from": 6,
+      "to": 5,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 1
+    },
+    {
+      "from": 6,
+      "to": 5,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 0
+    }
+  ],
+  "validation": {
+    "status": "RulesPending",
+    "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+    "fingerprint": "d358d9c56097f160ca63af8d6cb3f453888edc8e4a58aad52c40cbd9bfeefb7a",
+    "rulesVersion": "preview-v5-confirmed-transfers",
+    "movementVersion": "preview-v5-confirmed-transfers",
+    "replayPassed": true,
+    "transferReplayPassed": true,
+    "interactionReplayPassed": true,
+    "formal": false,
+    "steps": 40,
+    "confirmedSteps": 40,
+    "peakStorage": 0,
+    "visitedNodes": 0,
+    "solution": [
+      {
+        "from": 1,
+        "to": 0,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 8
+      },
+      {
+        "from": 1,
+        "to": 3,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 7
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 7
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 10
+      },
+      {
+        "from": 1,
+        "to": 4,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 5
+      },
+      {
+        "from": 0,
+        "to": 1,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 10
+      },
+      {
+        "from": 7,
+        "to": 0,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 11
+      },
+      {
+        "from": 1,
+        "to": 3,
+        "count": 3,
+        "heldCount": 3,
+        "actualCount": 3,
+        "sourceIndex": 4
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 2
+      },
+      {
+        "from": 7,
+        "to": 1,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 9
+      },
+      {
+        "from": 4,
+        "to": 7,
+        "count": 3,
+        "heldCount": 3,
+        "actualCount": 3,
+        "sourceIndex": 9
+      },
+      {
+        "from": 4,
+        "to": 1,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 7
+      },
+      {
+        "from": 0,
+        "to": 4,
+        "count": 4,
+        "heldCount": 4,
+        "actualCount": 4,
+        "sourceIndex": 7
+      },
+      {
+        "from": 2,
+        "to": 0,
+        "count": 5,
+        "heldCount": 5,
+        "actualCount": 5,
+        "sourceIndex": 7
+      },
+      {
+        "from": 3,
+        "to": 1,
+        "count": 6,
+        "heldCount": 6,
+        "actualCount": 6,
+        "sourceIndex": 6
+      },
+      {
+        "from": 7,
+        "to": 2,
+        "count": 5,
+        "heldCount": 5,
+        "actualCount": 5,
+        "sourceIndex": 7
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "count": 6,
+        "heldCount": 6,
+        "actualCount": 6,
+        "sourceIndex": 5
+      },
+      {
+        "from": 4,
+        "to": 7,
+        "count": 3,
+        "heldCount": 3,
+        "actualCount": 3,
+        "sourceIndex": 2
+      },
+      {
+        "from": 7,
+        "to": 4,
+        "count": 4,
+        "heldCount": 4,
+        "actualCount": 4,
+        "sourceIndex": 6
+      },
+      {
+        "from": 7,
+        "to": 4,
+        "count": 6,
+        "heldCount": 6,
+        "actualCount": 6,
+        "sourceIndex": 0
+      },
+      {
+        "from": 5,
+        "to": 7,
+        "count": 3,
+        "heldCount": 3,
+        "actualCount": 3,
+        "sourceIndex": 9
+      },
+      {
+        "from": 5,
+        "to": 7,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 8
+      },
+      {
+        "from": 5,
+        "to": 7,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 7
+      },
+      {
+        "from": 5,
+        "to": 7,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 6
+      },
+      {
+        "from": 5,
+        "to": 7,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 5
+      },
+      {
+        "from": 5,
+        "to": 7,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 4
+      },
+      {
+        "from": 5,
+        "to": 7,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 3
+      },
+      {
+        "from": 5,
+        "to": 7,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 2
+      },
+      {
+        "from": 5,
+        "to": 7,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 1
+      },
+      {
+        "from": 5,
+        "to": 7,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 0
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "count": 3,
+        "heldCount": 3,
+        "actualCount": 3,
+        "sourceIndex": 9
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 8
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 7
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 6
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 5
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 4
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 3
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 2
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 1
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 0
+      }
+    ],
+    "unresolvedSteps": []
+  },
+  "optimality": {
+    "version": "PetOptimal-AStar-runs-hidden-barriers-2",
+    "status": "Optimal",
+    "fingerprint": "d358d9c56097f160ca63af8d6cb3f453888edc8e4a58aad52c40cbd9bfeefb7a",
+    "rulesVersion": "preview-v5-confirmed-transfers",
+    "proven": true,
+    "referenceOnly": true,
+    "minimumTransfers": 40,
+    "minimumClicks": 80,
+    "lowerBound": 40,
+    "typeRuns": 25,
+    "sameTypeHiddenBarriers": 20,
+    "concealedSingleRunTypes": 2,
+    "visitedNodes": 0,
+    "method": "admissible-lower-bound-equals-replayed-witness",
+    "informationModel": "fixed-layout-full-information"
+  }
+}

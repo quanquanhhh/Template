@@ -48,9 +48,6 @@ namespace MythMerge
 
         public void InitializeModule()
         {
-            EnsureUIRoot();
-            //TODo BindingRootObj
-            
             if (instanceRoot == null)
             {
                 instanceRoot = GameObject.Find("Root/UIRoot/UICanvas").transform;
@@ -71,35 +68,6 @@ namespace MythMerge
             
             instanceRoot.gameObject.layer = LayerMask.NameToLayer("UI");
             UIRootStatic = instanceRoot;
-        }
-
-        private static void EnsureUIRoot()
-        {
-            var root = GameObject.Find("Root") ?? new GameObject("Root");
-            UnityEngine.Object.DontDestroyOnLoad(root);
-            Transform Child(Transform parent, string name, bool rect = false)
-            {
-                var child = parent.Find(name);
-                if (child != null) return child;
-                var go = rect ? new GameObject(name, typeof(RectTransform)) : new GameObject(name);
-                go.transform.SetParent(parent, false); return go.transform;
-            }
-            var ui = Child(root.transform, "UIRoot");
-            var cameraNode = Child(ui, "UICamera");
-            var camera = cameraNode.GetComponent<Camera>();
-            if (camera == null) camera = cameraNode.gameObject.AddComponent<Camera>();
-            camera.orthographic = true; camera.clearFlags = CameraClearFlags.Depth; camera.cullingMask = 1 << 5; camera.depth = 10;
-            var canvasNode = Child(ui, "UICanvas", true);
-            var canvas = canvasNode.GetComponent<Canvas>();
-            if (canvas == null) canvas = canvasNode.gameObject.AddComponent<Canvas>();
-            canvas.renderMode = RenderMode.ScreenSpaceCamera; canvas.worldCamera = camera;
-            var scaler = canvasNode.GetComponent<CanvasScaler>();
-            if (scaler == null) scaler = canvasNode.gameObject.AddComponent<CanvasScaler>();
-            scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize; scaler.referenceResolution = new Vector2(768, 1536); scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.Expand;
-            if (canvasNode.GetComponent<GraphicRaycaster>() == null) canvasNode.gameObject.AddComponent<GraphicRaycaster>();
-            var events = Child(ui, "EventSystem");
-            if (events.GetComponent<UnityEngine.EventSystems.EventSystem>() == null) events.gameObject.AddComponent<UnityEngine.EventSystems.EventSystem>();
-            if (events.GetComponent<UnityEngine.InputSystem.UI.InputSystemUIInputModule>() == null) events.gameObject.AddComponent<UnityEngine.InputSystem.UI.InputSystemUIInputModule>();
         }
 
         public bool EnableEventSystem

@@ -7,13 +7,10 @@
 // ChangeLog :
 // **********************************************
 using System;
-using System.Linq;
-using System.Collections.Generic;
+using System.Reflection;
 using System.Threading;
 using System.Threading.Tasks;
-using Cysharp.Threading.Tasks;
 using YooAsset;
-using DG.Tweening;
 using MythMerge.LauncherEngine;
 using TMPro;
 using UnityEngine;
@@ -25,6 +22,7 @@ namespace MythMerge
     {
         private IFsmManager _fsmManager;
         private IFsm<MMLauncherFsm> _fsm;
+        private bool _failed;
 
         public TextMeshProUGUI debugText;
 
@@ -34,6 +32,11 @@ namespace MythMerge
         public bool IsFetchVersionInfoSucceed = false;
 
         public GameObject LoadingView;
+
+        public ResourcePackage Package { get; set; }
+        public Assembly HotAssembly { get; set; }
+        public Func<Task> ExitGame { get; set; }
+        public CancellationToken Token { get; private set; }
 
         public Type[] fsmStateTypes =
         {
@@ -46,21 +49,45 @@ namespace MythMerge
             typeof(MMFsmStateLaunchGame)
         };
  
-        private Tween _tween;
-
         public void ShowInitializeText(float initializeProgress)
         {
-            if (LoadingView != null)
+            if (LoadingView == null)
             {
-                var slider = LoadingView.transform.Find("ProgressSlider").GetComponent<Slider>();
-                var textMeshProUGUI = LoadingView.transform.Find("ProgressSlider/ProgressText").GetComponent<TextMeshProUGUI>();
-                slider.value = initializeProgress;
-                textMeshProUGUI.text = LocaleHelper.GetInitializeText(initializeProgress*100);
+                return;
+            }
+
+            var slider = LoadingView.transform.Find("ProgressSlider")?.GetComponent<Slider>();
+            var label = LoadingView.transform.Find("ProgressSlider/ProgressText")?.GetComponent<TextMeshProUGUI>();
+            float progress = Mathf.Clamp01(initializeProgress);
+            if (slider != null)
+            {
+                slider.value = progress;
+            }
+            if (label != null)
+            {
+                label.text = $"{Mathf.RoundToInt(progress * 100)}%";
+            }
+        }
+
+        public void Fail(Exception error)
+        {
+            _failed = true;
+            Debug.LogException(error);
+            if (LoadingView == null)
+            {
+                return;
+            }
+
+            var label = LoadingView.transform.Find("ProgressSlider/ProgressText")?.GetComponent<TextMeshProUGUI>();
+            if (label != null)
+            {
+                label.text = "Unable to load";
             }
         }
  
-        public void Initialize()
+        public void Initialize(CancellationToken token)
         {
+            Token = token;
             _fsmManager = new FsmManager();
 
             var fsmStates = new FsmState<MMLauncherFsm>[fsmStateTypes.Length];
@@ -71,6 +98,37 @@ namespace MythMerge
             }
 
             _fsm = _fsmManager.CreateFsm("Launcher", this, fsmStates);
+        }
+
+        public async Task ShutdownAsync()
+        {
+            try
+            {
+                if (ExitGame != null)
+                {
+                    await ExitGame();
+                    ExitGame = null;
+                }
+            }
+            finally
+            {
+                if (LoadingView != null)
+                {
+                    UnityEngine.Object.Destroy(LoadingView);
+                    LoadingView = null;
+                }
+                if (_fsm != null)
+                {
+                    _fsmManager.DestroyFsm(_fsm);
+                    _fsm = null;
+                }
+                if (Package != null && YooAssets.IsInitialized)
+                {
+                    await Package.DestroyPackageAsync();
+                    YooAssets.RemovePackage(Package.PackageName);
+                    Package = null;
+                }
+            }
         }
       
         public void Start() 
@@ -85,7 +143,7 @@ namespace MythMerge
 
         public void Update()
         {
-            if (_fsm != null )
+            if (_fsm != null && !_failed)
             {
                  if (LoadingView != null && !(_fsm.CurrentState is MMFsmStateLaunchGame))
                  {

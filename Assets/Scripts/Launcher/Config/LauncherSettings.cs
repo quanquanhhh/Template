@@ -18,6 +18,7 @@ namespace MythMerge
     [CreateAssetMenu(menuName = "MythMerge/MM Settings")]
     public class LauncherSettings : ScriptableObject
     { 
+        public const string HotAssemblyName = "MM1.HotUpdate";
         public static string LauncherSettingsPath = "Settings/GameSetting";
 
         private static LauncherSettings _instance;

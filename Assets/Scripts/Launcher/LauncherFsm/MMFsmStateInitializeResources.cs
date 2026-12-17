@@ -1,33 +1,29 @@
-// **********************************************
-// 
 // Author : xuejie.guo
-// Date : 2023/06/25/11:08
-// Ver : 1.0.0
-// Description : LFsmStateInitializeResources.cs
-// ChangeLog :
-// **********************************************
-
 using System;
-using System.IO;
-using System.Security.Cryptography;
-using System.Text;
-using Cysharp.Threading.Tasks;
+using System.Collections.Generic;
 using MythMerge.LauncherEngine;
-using UnityEngine;
 using YooAsset;
 
 namespace MythMerge
 {
-    public class MMRemoteServices : IRemoteService
+    public sealed class MMRemoteServices : IRemoteService
     {
-        private readonly string hostUrl; 
-        public MMRemoteServices(string inHostUrl)
+        private readonly string _primary;
+        private readonly string _fallback;
+
+        public MMRemoteServices(string primary, string fallback)
         {
-            hostUrl = inHostUrl;
+            _primary = primary?.TrimEnd('/');
+            _fallback = fallback?.TrimEnd('/');
         }
-        public System.Collections.Generic.IReadOnlyList<string> GetRemoteUrls(string fileName)
+
+        public IReadOnlyList<string> GetRemoteUrls(string fileName)
         {
-            return new[] { $"{hostUrl}/{fileName}"};
+            if (string.IsNullOrWhiteSpace(_fallback) || _primary == _fallback)
+            {
+                return new[] { $"{_primary}/{fileName}" };
+            }
+            return new[] { $"{_primary}/{fileName}", $"{_fallback}/{fileName}" };
         }
     }
 
@@ -35,51 +31,64 @@ namespace MythMerge
     {
         protected override void OnInit(IFsm<MMLauncherFsm> procedureOwner)
         {
-            stepDeltaProgress = 0.08f;
+            stepDeltaProgress = 0.36f;
             base.OnInit(procedureOwner);
         }
 
         protected override async void OnEnter(IFsm<MMLauncherFsm> procedureOwner)
         {
             base.OnEnter(procedureOwner);
-
-            InitializePackageOperation initOp = null;
-            
-            YooAssets.Initialize();
-
-            if (GlobalSetting.PlayMode == EPlayMode.EditorSimulateMode)
+            var launcher = procedureOwner.Owner;
+            var token = launcher.Token;
+            try
             {
-    
-                var defaultPackage = YooAssets.CreatePackage(GlobalSetting.DefaultPackageName);
-                var buildResult = EditorSimulateBuildInvoker.Build(
-                    GlobalSetting.DefaultPackageName, (int)EBundleType.VirtualAssetBundle);
-                var options = new EditorSimulateModeOptions
+                token.ThrowIfCancellationRequested();
+                if (!YooAssets.IsInitialized)
+                {
+                    YooAssets.Initialize();
+                }
+                var settings = LauncherSettings.Instance;
+                var package = YooAssets.CreatePackage(settings.PackageName);
+                launcher.Package = package;
+                InitializePackageOptions options;
+#if UNITY_EDITOR
+                var result = EditorSimulateBuildInvoker.Build(settings.PackageName, (int)EBundleType.VirtualAssetBundle);
+                options = new EditorSimulateModeOptions
                 {
                     EditorFileSystemParameters =
-                        FileSystemParameters.CreateDefaultEditorFileSystemParameters(
-                            buildResult.PackageRootDirectory)
+                        FileSystemParameters.CreateDefaultEditorFileSystemParameters(result.PackageRootDirectory)
                 };
-                initOp = defaultPackage.InitializePackageAsync(options);
+#else
+                if (GlobalSetting.PlayMode == EPlayMode.HostPlayMode)
+                {
+                    if (string.IsNullOrWhiteSpace(settings.ResServerURL))
+                    {
+                        throw new GameFrameworkException("Host mode requires a resource server URL.");
+                    }
+                    options = HotResourceServices.CreateHostOptions(
+                        new MMRemoteServices(settings.ResServerURL, settings.ResServerFallbackURL), settings._AesKey);
+                }
+                else
+                {
+                    options = HotResourceServices.CreateOfflineOptions(settings._AesKey);
+                }
+#endif
+                var initialize = package.InitializePackageAsync(options);
+                await initialize;
+                token.ThrowIfCancellationRequested();
+                if (initialize.Status != EOperationStatus.Succeeded)
+                {
+                    throw new GameFrameworkException(initialize.Error);
+                }
+                ChangeState<MMFsmStateCheckAndUpdateManifest>(procedureOwner);
             }
-            // 联机运行模式
-            else
+            catch (OperationCanceledException)
             {
-                var options = HotResourceServices.CreateHostOptions(
-                    new MMRemoteServices(GlobalSetting.GetHostResUrl()),
-                    LauncherSettings.Instance._AesKey);
-
-                var defaultPackage = YooAssets.CreatePackage(GlobalSetting.DefaultPackageName);
-                initOp = defaultPackage.InitializePackageAsync(options);
-                
             }
-
-            await initOp.ToUniTask();
-            if (initOp.Status != EOperationStatus.Succeeded)
+            catch (Exception error)
             {
-                Log.Error("[Launcher] FsmStateInitializeResources:Error-> :" + initOp.Error);
+                launcher.Fail(error);
             }
-            ChangeState<MMFsmStateCheckAndUpdateManifest>(procedureOwner);
-            
         }
     }
 }

@@ -1,0 +1,5393 @@
+{
+  "id": 25,
+  "rows": 10,
+  "columns": 9,
+  "storageSlots": 5,
+  "seconds": 240,
+  "storageUnlocked": [
+    true,
+    true,
+    true,
+    false,
+    false
+  ],
+  "migrationNote": "2026-11-13 新节奏35关；固定3个可用备用格，难度通过连续段/断段/可见/未知调整。最少步数是当前参考归列规则、固定真实类型下的最优值。",
+  "targetDifficulty": -1,
+  "seed": 201577,
+  "legacyV1Difficulty": -1,
+  "transferTiming": {
+    "launchInterval": 0.065,
+    "jumpDuration": 0.42,
+    "followInterval": 0.1,
+    "feedDuration": 0.12,
+    "arcHeight": 160.0,
+    "jumpHeight": 65.0,
+    "referencePetSize": 34.0,
+    "minBaseSpeed": 420.0,
+    "maxBaseSpeed": 540.0,
+    "overallSpeedMultiplier": 1.0,
+    "singlePetSpeedMultiplier": 1.06,
+    "multiPetSpeedMultiplier": 0.97,
+    "nearDistance": 98.0,
+    "farDistance": 882.0,
+    "petSpacing": 6.0,
+    "turnRadius": 28.0,
+    "obstacleClearance": 8.0,
+    "nearCrossingMultiplier": 1.0,
+    "farCrossingMultiplier": 1.95,
+    "nearFallingMultiplier": 2.6,
+    "farFallingMultiplier": 1.608,
+    "fallTransitionDistance": 140.0,
+    "transitionCurvePower": 1.0,
+    "landingSlowdownDistance": 85.0,
+    "formationDistance": 80.0
+  },
+  "generationParameters": null,
+  "title": "藏在中间的伙伴",
+  "tutorial": false,
+  "cells": [
+    {
+      "type": 0,
+      "hidden": false
+    },
+    {
+      "type": 0,
+      "hidden": false
+    },
+    {
+      "type": 0,
+      "hidden": false
+    },
+    {
+      "type": 0,
+      "hidden": false
+    },
+    {
+      "type": 0,
+      "hidden": false
+    },
+    {
+      "type": 2,
+      "hidden": false
+    },
+    {
+      "type": 2,
+      "hidden": false
+    },
+    {
+      "type": 4,
+      "hidden": false
+    },
+    {
+      "type": 5,
+      "hidden": false
+    },
+    {
+      "type": 3,
+      "hidden": false
+    },
+    {
+      "type": 1,
+      "hidden": true
+    },
+    {
+      "type": 1,
+      "hidden": false
+    },
+    {
+      "type": 0,
+      "hidden": false
+    },
+    {
+      "type": 0,
+      "hidden": false
+    },
+    {
+      "type": 0,
+      "hidden": false
+    },
+    {
+      "type": 0,
+      "hidden": false
+    },
+    {
+      "type": 0,
+      "hidden": false
+    },
+    {
+      "type": 4,
+      "hidden": false
+    },
+    {
+      "type": 5,
+      "hidden": false
+    },
+    {
+      "type": -1,
+      "hidden": false
+    },
+    {
+      "type": 2,
+      "hidden": false
+    },
+    {
+      "type": 2,
+      "hidden": false
+    },
+    {
+      "type": 2,
+      "hidden": false
+    },
+    {
+      "type": 2,
+      "hidden": false
+    },
+    {
+      "type": 2,
+      "hidden": false
+    },
+    {
+      "type": 4,
+      "hidden": false
+    },
+    {
+      "type": 4,
+      "hidden": false
+    },
+    {
+      "type": 4,
+      "hidden": false
+    },
+    {
+      "type": 2,
+      "hidden": false
+    },
+    {
+      "type": 5,
+      "hidden": false
+    },
+    {
+      "type": 3,
+      "hidden": false
+    },
+    {
+      "type": 3,
+      "hidden": false
+    },
+    {
+      "type": 3,
+      "hidden": false
+    },
+    {
+      "type": 3,
+      "hidden": false
+    },
+    {
+      "type": 3,
+      "hidden": false
+    },
+    {
+      "type": 3,
+      "hidden": false
+    },
+    {
+      "type": 3,
+      "hidden": false
+    },
+    {
+      "type": 3,
+      "hidden": true
+    },
+    {
+      "type": 5,
+      "hidden": false
+    },
+    {
+      "type": -1,
+      "hidden": false
+    },
+    {
+      "type": 4,
+      "hidden": false
+    },
+    {
+      "type": 4,
+      "hidden": false
+    },
+    {
+      "type": 5,
+      "hidden": false
+    },
+    {
+      "type": -1,
+      "hidden": false
+    },
+    {
+      "type": -1,
+      "hidden": false
+    },
+    {
+      "type": -1,
+      "hidden": false
+    },
+    {
+      "type": -1,
+      "hidden": false
+    },
+    {
+      "type": -1,
+      "hidden": false
+    },
+    {
+      "type": -1,
+      "hidden": false
+    },
+    {
+      "type": -1,
+      "hidden": false
+    },
+    {
+      "type": 5,
+      "hidden": false
+    },
+    {
+      "type": 5,
+      "hidden": false
+    },
+    {
+      "type": 5,
+      "hidden": false
+    },
+    {
+      "type": 5,
+      "hidden": false
+    },
+    {
+      "type": 4,
+      "hidden": false
+    },
+    {
+      "type": 4,
+      "hidden": false
+    },
+    {
+      "type": 2,
+      "hidden": false
+    },
+    {
+      "type": 2,
+      "hidden": false
+    },
+    {
+      "type": 5,
+      "hidden": false
+    },
+    {
+      "type": 4,
+      "hidden": false
+    },
+    {
+      "type": 6,
+      "hidden": true
+    },
+    {
+      "type": 6,
+      "hidden": true
+    },
+    {
+      "type": 6,
+      "hidden": true
+    },
+    {
+      "type": 6,
+      "hidden": true
+    },
+    {
+      "type": 6,
+      "hidden": true
+    },
+    {
+      "type": 6,
+      "hidden": true
+    },
+    {
+      "type": 6,
+      "hidden": true
+    },
+    {
+      "type": 6,
+      "hidden": true
+    },
+    {
+      "type": 6,
+      "hidden": false
+    },
+    {
+      "type": 6,
+      "hidden": false
+    },
+    {
+      "type": 7,
+      "hidden": true
+    },
+    {
+      "type": 7,
+      "hidden": true
+    },
+    {
+      "type": 7,
+      "hidden": true
+    },
+    {
+      "type": 7,
+      "hidden": true
+    },
+    {
+      "type": 7,
+      "hidden": true
+    },
+    {
+      "type": 7,
+      "hidden": true
+    },
+    {
+      "type": 7,
+      "hidden": true
+    },
+    {
+      "type": 7,
+      "hidden": true
+    },
+    {
+      "type": 7,
+      "hidden": false
+    },
+    {
+      "type": 7,
+      "hidden": false
+    },
+    {
+      "type": 1,
+      "hidden": false
+    },
+    {
+      "type": 1,
+      "hidden": false
+    },
+    {
+      "type": 1,
+      "hidden": false
+    },
+    {
+      "type": 1,
+      "hidden": false
+    },
+    {
+      "type": 1,
+      "hidden": false
+    },
+    {
+      "type": 1,
+      "hidden": true
+    },
+    {
+      "type": 1,
+      "hidden": false
+    },
+    {
+      "type": 1,
+      "hidden": true
+    },
+    {
+      "type": 3,
+      "hidden": false
+    },
+    {
+      "type": -1,
+      "hidden": false
+    }
+  ],
+  "fixedAnimalIds": [
+    "pig",
+    "cat",
+    "dog",
+    "rabbit",
+    "panda",
+    "fox",
+    "frog",
+    "bear"
+  ],
+  "rules": {
+    "version": "preview-v5-confirmed-transfers",
+    "movementVersion": "preview-v5-confirmed-transfers",
+    "confirmed": false,
+    "emptyColumnTransfer": 1,
+    "lockCompleted": true,
+    "allowHiddenPick": false,
+    "revealTopOnInitialize": false,
+    "revealExposedSameType": false,
+    "goalAllTypesFullAndStorageEmpty": true,
+    "timeoutFails": false,
+    "undoUnlimited": false,
+    "videoEntryEnabled": false,
+    "storageUnlockEnabled": false,
+    "shufflePolicy": "disabled-pending-confirmation",
+    "confirmationNote": ""
+  },
+  "weights": {
+    "version": "V1",
+    "mixed": 1,
+    "spread": 1,
+    "cross": 1,
+    "hidden": 1
+  },
+  "score": {
+    "mixed": 0,
+    "spread": 0,
+    "cross": 0,
+    "hidden": 0,
+    "total": -1,
+    "version": "DifficultyV2",
+    "algorithmVersion": "DifficultyV2-1.0.0",
+    "strategyVersion": "PetSolver-weighted-best-first-lexicographic-v2",
+    "fingerprint": "0de1ccf42b344ccf6f5dea701b951d4acc2b1cca7f7e43fd2bbb6a92d534d3ca",
+    "rulesVersion": "preview-v5-confirmed-transfers",
+    "movementVersion": "preview-v5-confirmed-transfers",
+    "analysisStatus": "Incomplete",
+    "spaceStatus": "Complete",
+    "riskStatus": "Unknown: 存在未完成搜索的分支，不把超时计入死路。",
+    "initialSolvability": "Solvable",
+    "arrangementScore": 5.0,
+    "unknownScore": 5.613945732597295,
+    "spaceScore": 0.0,
+    "riskScore": -1.0,
+    "rawTotal": -1.0,
+    "knownScore": 10.613945732597294,
+    "arrangementCoefficient": 0.25,
+    "unknownCoefficient": 0.14034864331493238,
+    "spaceCoefficient": 0.0,
+    "riskCoefficient": -1.0,
+    "hiddenRatio": 0.25,
+    "hiddenEntropy": 0.56139457325972952,
+    "groups": 26,
+    "totalPets": 80,
+    "types": 8,
+    "hiddenCells": 20,
+    "unlockedStorage": 3,
+    "minStorage": 0,
+    "riskActions": 239,
+    "riskDeadEnds": 0,
+    "riskUnknown": 215,
+    "riskStatesChecked": 8,
+    "arrangementComplete": true,
+    "unknownComplete": true,
+    "spaceComplete": true,
+    "riskComplete": false,
+    "complete": false,
+    "referenceOnly": true,
+    "initialSolvable": true,
+    "hiddenTypeCounts": [
+      0,
+      3,
+      0,
+      1,
+      0,
+      0,
+      8,
+      8
+    ],
+    "analysisParameters": {
+      "maxNodes": 500000,
+      "milliseconds": 60000,
+      "riskPrefixStates": 8,
+      "strategyVersion": "PetSolver-weighted-best-first-lexicographic-v2"
+    },
+    "storageProofs": [
+      {
+        "available": 0,
+        "visitedNodes": 104,
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "solved": true,
+        "exhausted": false,
+        "allowedSlots": [],
+        "solution": [
+          {
+            "from": 3,
+            "to": 1,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 8
+          },
+          {
+            "from": 8,
+            "to": 3,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 8
+          },
+          {
+            "from": 0,
+            "to": 3,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 9
+          },
+          {
+            "from": 0,
+            "to": 4,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 8
+          },
+          {
+            "from": 1,
+            "to": 4,
+            "count": 2,
+            "heldCount": 2,
+            "actualCount": 2,
+            "sourceIndex": 8
+          },
+          {
+            "from": 0,
+            "to": 1,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 7
+          },
+          {
+            "from": 2,
+            "to": 4,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 9
+          },
+          {
+            "from": 2,
+            "to": 0,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 8
+          },
+          {
+            "from": 5,
+            "to": 1,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 9
+          },
+          {
+            "from": 5,
+            "to": 4,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 8
+          },
+          {
+            "from": 5,
+            "to": 0,
+            "count": 2,
+            "heldCount": 2,
+            "actualCount": 2,
+            "sourceIndex": 6
+          },
+          {
+            "from": 5,
+            "to": 2,
+            "count": 2,
+            "heldCount": 2,
+            "actualCount": 2,
+            "sourceIndex": 4
+          },
+          {
+            "from": 4,
+            "to": 5,
+            "count": 6,
+            "heldCount": 6,
+            "actualCount": 6,
+            "sourceIndex": 2
+          },
+          {
+            "from": 1,
+            "to": 4,
+            "count": 3,
+            "heldCount": 3,
+            "actualCount": 3,
+            "sourceIndex": 7
+          },
+          {
+            "from": 2,
+            "to": 4,
+            "count": 5,
+            "heldCount": 5,
+            "actualCount": 5,
+            "sourceIndex": 5
+          },
+          {
+            "from": 0,
+            "to": 2,
+            "count": 5,
+            "heldCount": 5,
+            "actualCount": 5,
+            "sourceIndex": 5
+          },
+          {
+            "from": 1,
+            "to": 0,
+            "count": 5,
+            "heldCount": 5,
+            "actualCount": 5,
+            "sourceIndex": 2
+          },
+          {
+            "from": 1,
+            "to": 8,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 1
+          },
+          {
+            "from": 8,
+            "to": 1,
+            "count": 3,
+            "heldCount": 3,
+            "actualCount": 3,
+            "sourceIndex": 6
+          },
+          {
+            "from": 1,
+            "to": 8,
+            "count": 4,
+            "heldCount": 4,
+            "actualCount": 4,
+            "sourceIndex": 0
+          },
+          {
+            "from": 6,
+            "to": 1,
+            "count": 2,
+            "heldCount": 2,
+            "actualCount": 2,
+            "sourceIndex": 8
+          },
+          {
+            "from": 6,
+            "to": 1,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 7
+          },
+          {
+            "from": 6,
+            "to": 1,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 6
+          },
+          {
+            "from": 6,
+            "to": 1,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 5
+          },
+          {
+            "from": 6,
+            "to": 1,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 4
+          },
+          {
+            "from": 6,
+            "to": 1,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 3
+          },
+          {
+            "from": 6,
+            "to": 1,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 2
+          },
+          {
+            "from": 6,
+            "to": 1,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 1
+          },
+          {
+            "from": 1,
+            "to": 6,
+            "count": 9,
+            "heldCount": 9,
+            "actualCount": 9,
+            "sourceIndex": 0
+          },
+          {
+            "from": 7,
+            "to": 1,
+            "count": 2,
+            "heldCount": 2,
+            "actualCount": 2,
+            "sourceIndex": 8
+          },
+          {
+            "from": 7,
+            "to": 1,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 7
+          },
+          {
+            "from": 7,
+            "to": 1,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 6
+          },
+          {
+            "from": 7,
+            "to": 1,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 5
+          },
+          {
+            "from": 7,
+            "to": 1,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 4
+          },
+          {
+            "from": 7,
+            "to": 1,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 3
+          },
+          {
+            "from": 7,
+            "to": 1,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 2
+          },
+          {
+            "from": 7,
+            "to": 1,
+            "count": 1,
+            "heldCount": 1,
+            "actualCount": 1,
+            "sourceIndex": 1
+          },
+          {
+            "from": 1,
+            "to": 7,
+            "count": 9,
+            "heldCount": 9,
+            "actualCount": 9,
+            "sourceIndex": 0
+          }
+        ]
+      }
+    ],
+    "riskProofs": [
+      {
+        "stateIndex": 0,
+        "visitedNodes": 133,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 8,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 209,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 209,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 209,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 0,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 121,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 3,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 34,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 4,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 184,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 184,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 184,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 167,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 1,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 123,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 3,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 35,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 4,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 130,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 130,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 130,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 2,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 1,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 1,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 98,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 4,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 98,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 98,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 98,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 3,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 2085,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 4,
+          "to": 1,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 2
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 36463,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Unknown",
+        "message": "未确定：达到搜索时间或节点上限，不能判定无解。",
+        "move": {
+          "from": 4,
+          "to": 3,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 2
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 0,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 2
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 0,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 2
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 0,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 2
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 0,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 0,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 0,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 0,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 0,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 0,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 0,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 0,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 0,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 0,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 0,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 0,
+        "visitedNodes": 0,
+        "stateFingerprint": "ad8e53ec36019aa8a9e5f2c8581b73c9a17dcbd5a9dd88797734b3423d06e21f",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 3,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 8,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 4,
+          "count": 2,
+          "heldCount": 2,
+          "actualCount": 2,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 98,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 98,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 98,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Solvable",
+        "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+        "move": {
+          "from": 1,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 4,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 3,
+          "to": 8,
+          "count": 1,
+          "heldCount": 8,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 3,
+          "to": 9,
+          "count": 1,
+          "heldCount": 8,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 3,
+          "to": 10,
+          "count": 1,
+          "heldCount": 8,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 3,
+          "to": 11,
+          "count": 1,
+          "heldCount": 8,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 2
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 2
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 2
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 3,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 1,
+        "visitedNodes": 0,
+        "stateFingerprint": "b236b884ee990afc3527cae1008711d5746018f94e79ea923f947a19829d2eb7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 3,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 4,
+          "count": 2,
+          "heldCount": 2,
+          "actualCount": 2,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 4,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 3,
+          "to": 9,
+          "count": 1,
+          "heldCount": 9,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 3,
+          "to": 10,
+          "count": 1,
+          "heldCount": 9,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 3,
+          "to": 11,
+          "count": 1,
+          "heldCount": 9,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 2
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 2
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 2
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 2,
+        "visitedNodes": 0,
+        "stateFingerprint": "208d3dbf4d65268b96e037d34dd23147a2456bab2aaba8b27d3d984c3fe42217",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 4,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 0,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 4,
+          "count": 2,
+          "heldCount": 2,
+          "actualCount": 2,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 0,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 4,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 0,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 2
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 2
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 2
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 2
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 3,
+        "visitedNodes": 0,
+        "stateFingerprint": "e19eff5c6397f92123dc23fef2ec0e628de7001f193f35979fc09ad7891bf733",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 4,
+          "count": 2,
+          "heldCount": 2,
+          "actualCount": 2,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 4,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 3
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 3
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 3
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 0,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 4,
+        "visitedNodes": 0,
+        "stateFingerprint": "5121fa3a08b97ab50fb091578d40e992eb74f93f7481b56359e4500a1da657a7",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 1,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 0,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 4,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 9,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 5
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 10,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 5
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 11,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 5
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 0,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 1,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 5,
+        "visitedNodes": 0,
+        "stateFingerprint": "5b96ee537437da9e55e7e60b353a5cf55ed3c9acb41ef458c4c4043ac099fe06",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 4,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 9,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 5
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 10,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 5
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 11,
+          "count": 1,
+          "heldCount": 4,
+          "actualCount": 1,
+          "sourceIndex": 5
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 1,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 6,
+        "visitedNodes": 0,
+        "stateFingerprint": "e81586a5fbbf66d2181c6cfa5ef393ca115f390cfaf21420790e0eaa2b65e4c0",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 2,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 0,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 1,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 0,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 2,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 8
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 9,
+          "count": 1,
+          "heldCount": 5,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 10,
+          "count": 1,
+          "heldCount": 5,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 4,
+          "to": 11,
+          "count": 1,
+          "heldCount": 5,
+          "actualCount": 1,
+          "sourceIndex": 6
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 1,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 9,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 10,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 5,
+          "to": 11,
+          "count": 1,
+          "heldCount": 1,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 6,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 7,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 9
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 9,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 10,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      },
+      {
+        "stateIndex": 7,
+        "visitedNodes": 0,
+        "stateFingerprint": "52a7dd73320164fc1438e8a19335a1bbe431f6595ee6177103f42f65a8e0dcf1",
+        "status": "Unknown",
+        "message": "本次完整难度分析的共享时间/节点预算已耗尽。",
+        "move": {
+          "from": 8,
+          "to": 11,
+          "count": 1,
+          "heldCount": 2,
+          "actualCount": 1,
+          "sourceIndex": 7
+        }
+      }
+    ],
+    "referenceSolution": [
+      {
+        "from": 3,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 8
+      },
+      {
+        "from": 8,
+        "to": 3,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 8
+      },
+      {
+        "from": 0,
+        "to": 3,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 9
+      },
+      {
+        "from": 0,
+        "to": 4,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 8
+      },
+      {
+        "from": 1,
+        "to": 4,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 8
+      },
+      {
+        "from": 0,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 7
+      },
+      {
+        "from": 2,
+        "to": 4,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 9
+      },
+      {
+        "from": 2,
+        "to": 0,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 8
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 7
+      },
+      {
+        "from": 5,
+        "to": 9,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 9
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 8
+      },
+      {
+        "from": 5,
+        "to": 0,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 6
+      },
+      {
+        "from": 2,
+        "to": 5,
+        "count": 4,
+        "heldCount": 5,
+        "actualCount": 4,
+        "sourceIndex": 6
+      },
+      {
+        "from": 2,
+        "to": 10,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 5
+      },
+      {
+        "from": 0,
+        "to": 2,
+        "count": 5,
+        "heldCount": 5,
+        "actualCount": 5,
+        "sourceIndex": 5
+      },
+      {
+        "from": 1,
+        "to": 0,
+        "count": 5,
+        "heldCount": 5,
+        "actualCount": 5,
+        "sourceIndex": 2
+      },
+      {
+        "from": 1,
+        "to": 8,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 1
+      },
+      {
+        "from": 8,
+        "to": 1,
+        "count": 3,
+        "heldCount": 3,
+        "actualCount": 3,
+        "sourceIndex": 6
+      },
+      {
+        "from": 1,
+        "to": 8,
+        "count": 4,
+        "heldCount": 4,
+        "actualCount": 4,
+        "sourceIndex": 0
+      },
+      {
+        "from": 4,
+        "to": 1,
+        "count": 6,
+        "heldCount": 6,
+        "actualCount": 6,
+        "sourceIndex": 2
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "count": 6,
+        "heldCount": 6,
+        "actualCount": 6,
+        "sourceIndex": 4
+      },
+      {
+        "from": 9,
+        "to": 4,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 0
+      },
+      {
+        "from": 10,
+        "to": 4,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 0
+      },
+      {
+        "from": 1,
+        "to": 5,
+        "count": 6,
+        "heldCount": 6,
+        "actualCount": 6,
+        "sourceIndex": 0
+      },
+      {
+        "from": 6,
+        "to": 1,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 8
+      },
+      {
+        "from": 6,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 7
+      },
+      {
+        "from": 6,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 6
+      },
+      {
+        "from": 6,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 5
+      },
+      {
+        "from": 6,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 4
+      },
+      {
+        "from": 6,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 3
+      },
+      {
+        "from": 6,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 2
+      },
+      {
+        "from": 6,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 1
+      },
+      {
+        "from": 1,
+        "to": 6,
+        "count": 9,
+        "heldCount": 9,
+        "actualCount": 9,
+        "sourceIndex": 0
+      },
+      {
+        "from": 7,
+        "to": 1,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 8
+      },
+      {
+        "from": 7,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 7
+      },
+      {
+        "from": 7,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 6
+      },
+      {
+        "from": 7,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 5
+      },
+      {
+        "from": 7,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 4
+      },
+      {
+        "from": 7,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 3
+      },
+      {
+        "from": 7,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 2
+      },
+      {
+        "from": 7,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 1
+      },
+      {
+        "from": 1,
+        "to": 7,
+        "count": 9,
+        "heldCount": 9,
+        "actualCount": 9,
+        "sourceIndex": 0
+      }
+    ]
+  },
+  "solution": [
+    {
+      "from": 0,
+      "to": 8,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 9
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 8
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 8
+    },
+    {
+      "from": 5,
+      "to": 1,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 9
+    },
+    {
+      "from": 2,
+      "to": 5,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 9
+    },
+    {
+      "from": 0,
+      "to": 1,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 7
+    },
+    {
+      "from": 2,
+      "to": 0,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 8
+    },
+    {
+      "from": 5,
+      "to": 4,
+      "count": 2,
+      "heldCount": 2,
+      "actualCount": 2,
+      "sourceIndex": 8
+    },
+    {
+      "from": 5,
+      "to": 0,
+      "count": 2,
+      "heldCount": 2,
+      "actualCount": 2,
+      "sourceIndex": 6
+    },
+    {
+      "from": 5,
+      "to": 2,
+      "count": 2,
+      "heldCount": 2,
+      "actualCount": 2,
+      "sourceIndex": 4
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "count": 4,
+      "heldCount": 4,
+      "actualCount": 4,
+      "sourceIndex": 2
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "count": 3,
+      "heldCount": 3,
+      "actualCount": 3,
+      "sourceIndex": 7
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "count": 5,
+      "heldCount": 5,
+      "actualCount": 5,
+      "sourceIndex": 5
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "count": 5,
+      "heldCount": 5,
+      "actualCount": 5,
+      "sourceIndex": 5
+    },
+    {
+      "from": 3,
+      "to": 5,
+      "count": 2,
+      "heldCount": 2,
+      "actualCount": 2,
+      "sourceIndex": 8
+    },
+    {
+      "from": 1,
+      "to": 0,
+      "count": 5,
+      "heldCount": 5,
+      "actualCount": 5,
+      "sourceIndex": 2
+    },
+    {
+      "from": 8,
+      "to": 3,
+      "count": 2,
+      "heldCount": 2,
+      "actualCount": 2,
+      "sourceIndex": 8
+    },
+    {
+      "from": 1,
+      "to": 8,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 1
+    },
+    {
+      "from": 8,
+      "to": 1,
+      "count": 3,
+      "heldCount": 3,
+      "actualCount": 3,
+      "sourceIndex": 6
+    },
+    {
+      "from": 8,
+      "to": 1,
+      "count": 6,
+      "heldCount": 6,
+      "actualCount": 6,
+      "sourceIndex": 0
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "count": 2,
+      "heldCount": 2,
+      "actualCount": 2,
+      "sourceIndex": 8
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 7
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 6
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 5
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 4
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 3
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 2
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 1
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 0
+    },
+    {
+      "from": 7,
+      "to": 6,
+      "count": 2,
+      "heldCount": 2,
+      "actualCount": 2,
+      "sourceIndex": 8
+    },
+    {
+      "from": 7,
+      "to": 6,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 7
+    },
+    {
+      "from": 7,
+      "to": 6,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 6
+    },
+    {
+      "from": 7,
+      "to": 6,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 5
+    },
+    {
+      "from": 7,
+      "to": 6,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 4
+    },
+    {
+      "from": 7,
+      "to": 6,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 3
+    },
+    {
+      "from": 7,
+      "to": 6,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 2
+    },
+    {
+      "from": 7,
+      "to": 6,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 1
+    },
+    {
+      "from": 7,
+      "to": 6,
+      "count": 1,
+      "heldCount": 1,
+      "actualCount": 1,
+      "sourceIndex": 0
+    }
+  ],
+  "validation": {
+    "status": "RulesPending",
+    "message": "已确认转移与交互序列回放通过；其余草案规则仍待确认。",
+    "fingerprint": "b3769335c3f0e8a269edc17a0896263ef3751b9eac1098f1f8f3e567fdc02a38",
+    "rulesVersion": "preview-v5-confirmed-transfers",
+    "movementVersion": "preview-v5-confirmed-transfers",
+    "replayPassed": true,
+    "transferReplayPassed": true,
+    "interactionReplayPassed": true,
+    "formal": false,
+    "steps": 38,
+    "confirmedSteps": 38,
+    "peakStorage": 0,
+    "visitedNodes": 0,
+    "solution": [
+      {
+        "from": 0,
+        "to": 8,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 9
+      },
+      {
+        "from": 1,
+        "to": 4,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 8
+      },
+      {
+        "from": 0,
+        "to": 3,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 8
+      },
+      {
+        "from": 5,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 9
+      },
+      {
+        "from": 2,
+        "to": 5,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 9
+      },
+      {
+        "from": 0,
+        "to": 1,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 7
+      },
+      {
+        "from": 2,
+        "to": 0,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 8
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 8
+      },
+      {
+        "from": 5,
+        "to": 0,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 6
+      },
+      {
+        "from": 5,
+        "to": 2,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 4
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "count": 4,
+        "heldCount": 4,
+        "actualCount": 4,
+        "sourceIndex": 2
+      },
+      {
+        "from": 1,
+        "to": 4,
+        "count": 3,
+        "heldCount": 3,
+        "actualCount": 3,
+        "sourceIndex": 7
+      },
+      {
+        "from": 2,
+        "to": 4,
+        "count": 5,
+        "heldCount": 5,
+        "actualCount": 5,
+        "sourceIndex": 5
+      },
+      {
+        "from": 0,
+        "to": 2,
+        "count": 5,
+        "heldCount": 5,
+        "actualCount": 5,
+        "sourceIndex": 5
+      },
+      {
+        "from": 3,
+        "to": 5,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 8
+      },
+      {
+        "from": 1,
+        "to": 0,
+        "count": 5,
+        "heldCount": 5,
+        "actualCount": 5,
+        "sourceIndex": 2
+      },
+      {
+        "from": 8,
+        "to": 3,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 8
+      },
+      {
+        "from": 1,
+        "to": 8,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 1
+      },
+      {
+        "from": 8,
+        "to": 1,
+        "count": 3,
+        "heldCount": 3,
+        "actualCount": 3,
+        "sourceIndex": 6
+      },
+      {
+        "from": 8,
+        "to": 1,
+        "count": 6,
+        "heldCount": 6,
+        "actualCount": 6,
+        "sourceIndex": 0
+      },
+      {
+        "from": 6,
+        "to": 8,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 8
+      },
+      {
+        "from": 6,
+        "to": 8,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 7
+      },
+      {
+        "from": 6,
+        "to": 8,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 6
+      },
+      {
+        "from": 6,
+        "to": 8,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 5
+      },
+      {
+        "from": 6,
+        "to": 8,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 4
+      },
+      {
+        "from": 6,
+        "to": 8,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 3
+      },
+      {
+        "from": 6,
+        "to": 8,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 2
+      },
+      {
+        "from": 6,
+        "to": 8,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 1
+      },
+      {
+        "from": 6,
+        "to": 8,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 0
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "count": 2,
+        "heldCount": 2,
+        "actualCount": 2,
+        "sourceIndex": 8
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 7
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 6
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 5
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 4
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 3
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 2
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 1
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "count": 1,
+        "heldCount": 1,
+        "actualCount": 1,
+        "sourceIndex": 0
+      }
+    ],
+    "unresolvedSteps": []
+  },
+  "optimality": {
+    "version": "PetOptimal-AStar-runs-hidden-barriers-2",
+    "status": "Optimal",
+    "fingerprint": "b3769335c3f0e8a269edc17a0896263ef3751b9eac1098f1f8f3e567fdc02a38",
+    "rulesVersion": "preview-v5-confirmed-transfers",
+    "proven": true,
+    "referenceOnly": true,
+    "minimumTransfers": 38,
+    "minimumClicks": 76,
+    "lowerBound": 38,
+    "typeRuns": 26,
+    "sameTypeHiddenBarriers": 18,
+    "concealedSingleRunTypes": 2,
+    "visitedNodes": 0,
+    "method": "admissible-lower-bound-equals-replayed-witness",
+    "informationModel": "fixed-layout-full-information"
+  }
+}

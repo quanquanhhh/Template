@@ -30,8 +30,8 @@ MonoBehaviour:
       AssetTags: 
       ActiveRuleName: EnableGroup
       Collectors:
-      - CollectPath: Assets/AssetInApp
-        CollectorGUID: a87ab387fb392074dab7e1cfe11851fb
+      - CollectPath: Assets/AssetInApp/Config
+        CollectorGUID: 68b58af4ac60d854dae0776e87a0a5f2
         CollectorType: 0
         AddressRuleName: AddressByFileName
         PackRuleName: PackDirectory

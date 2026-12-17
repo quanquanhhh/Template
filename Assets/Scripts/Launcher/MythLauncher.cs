@@ -9,8 +9,7 @@
 
 using System;
 using System.Collections.Generic;
-using System.Threading.Tasks;
-using Cysharp.Threading.Tasks;
+using System.Threading;
 using MythMerge.LauncherEngine;
 using MythMerge;
 using MythMerge.Save;
@@ -29,6 +28,7 @@ namespace MythMerge
         //6.LauncherGame
          
         private MMLauncherFsm _mmLauncherFsm; 
+        private readonly CancellationTokenSource _lifetime = new CancellationTokenSource();
        
         private void Start()
         {
@@ -56,7 +56,7 @@ namespace MythMerge
                 }
     #endif
                 _mmLauncherFsm = new MMLauncherFsm();
-                _mmLauncherFsm.Initialize();
+                _mmLauncherFsm.Initialize(_lifetime.Token);
                 _mmLauncherFsm.Start();
                 
                 
@@ -82,6 +82,26 @@ namespace MythMerge
         {
             if (_mmLauncherFsm != null)
                 _mmLauncherFsm.Update();
+        }
+
+        private async void OnDestroy()
+        {
+            _lifetime.Cancel();
+            try
+            {
+                if (_mmLauncherFsm != null)
+                {
+                    await _mmLauncherFsm.ShutdownAsync();
+                }
+            }
+            catch (Exception error)
+            {
+                Debug.LogException(error);
+            }
+            finally
+            {
+                _lifetime.Dispose();
+            }
         }
         
         
